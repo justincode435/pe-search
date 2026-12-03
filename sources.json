@@ -1,0 +1,996 @@
+[
+ {
+  "id": 1,
+  "name": "Alberta.io Jobs",
+  "url": "https://alberta.io/jobs",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 2,
+  "name": "Alberta.io \u2014 CNRL Power Engineering Student copy",
+  "url": "https://alberta.io/jobs/6cbb1ab1-2e93-4112-bd5d-1f4bb80fcfdc-power-engineering-student",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 3,
+  "name": "Alberta.io \u2014 Engineering & Science category",
+  "url": "https://alberta.io/jobs/category/engineering-and-science",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 4,
+  "name": "Alberta.io \u2014 Government sector",
+  "url": "https://alberta.io/jobs/sector/government",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 5,
+  "name": "CNRL \u2014 Power Engineering Student (Campus Oracle, job 2425546)",
+  "url": "https://ehaa.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CNRL-Campus/job/2425546",
+  "category": "employer",
+  "kind": "portal"
+ },
+ {
+  "id": 6,
+  "name": "CNRL \u2014 Student Opportunities hub",
+  "url": "https://www.cnrl.com/careers/student-opportunities/",
+  "category": "employer",
+  "kind": "portal"
+ },
+ {
+  "id": 7,
+  "name": "Full Steam Ahead \u2014 Power Engineering Jobs",
+  "url": "https://fullsteamahead.ca/jobs",
+  "category": "board",
+  "kind": "niche"
+ },
+ {
+  "id": 8,
+  "name": "Full Steam Ahead \u2014 Steam time guide",
+  "url": "https://fullsteamahead.ca/articles/power-engineering-steam-time/",
+  "category": "board",
+  "kind": "niche"
+ },
+ {
+  "id": 9,
+  "name": "GrizzlyTrek \u2014 Apply",
+  "url": "https://grizzlytrek.applytojob.com/apply",
+  "category": "staffing",
+  "kind": "board"
+ },
+ {
+  "id": 10,
+  "name": "GrizzlyTrek Group",
+  "url": "https://www.grizzlytrekgroup.com/",
+  "category": "staffing",
+  "kind": "employer"
+ },
+ {
+  "id": 11,
+  "name": "Indeed Canada \u2014 Power Engineering Student, Alberta",
+  "url": "https://ca.indeed.com/jobs?q=%22Power+Engineering+Student%22&l=Alberta",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 12,
+  "name": "Indeed Canada \u2014 'considered an asset' power engineering, Alberta",
+  "url": "https://ca.indeed.com/jobs?q=%22considered+an+asset%22+%22power+engineering%22&l=Alberta",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 13,
+  "name": "Indeed Canada \u2014 Paramount Junior Plant Operator",
+  "url": "https://ca.indeed.com/viewjob?jk=d43626acfd3254e6",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 14,
+  "name": "Indeed Canada \u2014 ARC Plant Operator, Kakwa",
+  "url": "https://ca.indeed.com/viewjob?jk=c5ab577eda9b85b0&from=serp&vjs=3",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 15,
+  "name": "Job Bank Canada \u2014 power engineer search",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=power+engineer&locationstring=Alberta",
+  "category": "government",
+  "kind": "board"
+ },
+ {
+  "id": 16,
+  "name": "Job Bank Canada \u2014 labour market, Banff-Jasper-Rocky Mountain House",
+  "url": "https://www.jobbank.gc.ca/marketreport/summary-occupation/7828/geo25418;jsessionid=B8746D0D8399BA67AF265C33B6CC4D40.jobsearch77",
+  "category": "government",
+  "kind": "board"
+ },
+ {
+  "id": 17,
+  "name": "FLINT Corp \u2014 Plant Operator, Didsbury (SmartRecruiters)",
+  "url": "https://jobs.smartrecruiters.com/FLINTCorp1/3743990016315907",
+  "category": "employer",
+  "kind": "portal"
+ },
+ {
+  "id": 18,
+  "name": "FLINT Corp \u2014 Power Engineer, Peace River (SmartRecruiters)",
+  "url": "https://jobs.smartrecruiters.com/FLINTCorp1/3743990014368491-power-engineer?trid=fabd6de0-0faa-4200-a278-81969dba7981",
+  "category": "employer",
+  "kind": "portal"
+ },
+ {
+  "id": 19,
+  "name": "TAQA North \u2014 Contract Field Operator, Ferrier / Rocky Mountain House",
+  "url": "https://jobs.taqa.com/vacancies/2843/",
+  "category": "employer",
+  "kind": "portal"
+ },
+ {
+  "id": 20,
+  "name": "Jooble Canada \u2014 power plant, Alberta",
+  "url": "https://ca.jooble.org/jobs-power-plant/Alberta",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 21,
+  "name": "Jooble Canada \u2014 4th Class Power Engineer",
+  "url": "https://ca.jooble.org/jobs-4th-class-power-engineer",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 22,
+  "name": "Adzuna Canada \u2014 Rocky Mountain House gas plant",
+  "url": "https://www.adzuna.ca/rocky-mountain-house-region/gas-plant",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 23,
+  "name": "Adzuna Canada \u2014 Alberta operations",
+  "url": "https://www.adzuna.ca/alberta/operations?p=7",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 24,
+  "name": "Workopolis \u2014 plant operator, Alberta",
+  "url": "https://www.workopolis.com/search?l=alberta%2C+canada&q=plant+operator",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 25,
+  "name": "Glassdoor Canada \u2014 plant operator, Grande Prairie",
+  "url": "https://www.glassdoor.ca/Job/grande-prairie-plant-operator-jobs-SRCH_IL.0,14_IC2274649_KO15,29.htm",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 26,
+  "name": "Talent.com \u2014 ARC Contract Field Operator, Kakwa",
+  "url": "https://ca.talent.com/view?id=ecdf8e83dbe1",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 27,
+  "name": "CareerBeacon \u2014 power engineer, Calgary",
+  "url": "https://www.careerbeacon.com/en/search/power-engineer-jobs-in-calgary_alberta",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 28,
+  "name": "CareerBeacon \u2014 power engineer, Edmonton",
+  "url": "https://www.careerbeacon.com/en/search/power-engineer-jobs-in-edmonton_alberta",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 29,
+  "name": "Eluta \u2014 Power Engineer, Spruce Grove",
+  "url": "https://www.eluta.ca/Power-Engineer-jobs-in-Spruce-Grove-AB",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 30,
+  "name": "Eluta \u2014 Power Engineer, Medicine Hat",
+  "url": "https://www.eluta.ca/Power-Engineer-jobs-in-Medicine-Hat-AB",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 31,
+  "name": "SimplyHired Canada \u2014 Kiln Operator / 4th Class, Dunkley Lumber",
+  "url": "https://www.simplyhired.ca/job/bnq8cq92BbTbhHG3KUAyxL0URHVgrMZJEEXGKPrxxUcOJAxS7st-Pw",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 32,
+  "name": "ZipRecruiter \u2014 West Fraser, Blue Ridge",
+  "url": "https://www.ziprecruiter.com/co/West-Fraser/Jobs/-in-Blue-Ridge,AB?uuid=bBWnu54hhkGfib43NPeAnqqmqFs%3D&radius=25",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 33,
+  "name": "MapleStack \u2014 Strathcona Student Plant Operator",
+  "url": "https://maplestack.ca/jobs/strathconaresources-com/student-plant-operator",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 34,
+  "name": "MapleStack \u2014 Dow Operator, Fort Saskatchewan",
+  "url": "https://maplestack.ca/jobs/dow-com/operator-1",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 35,
+  "name": "MapleStack \u2014 Colliers Building Operator (contract)",
+  "url": "https://maplestack.ca/jobs/colliers-com/building-operator-contract",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 36,
+  "name": "MapleStack \u2014 Propak Steamfitter-Pipefitter, Airdrie",
+  "url": "https://maplestack.ca/jobs/propaksystems-com/ppcl-steamfitter-pipefitter-journeyman-apprentice",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 37,
+  "name": "YesJob \u2014 CNRL Power Engineering Student",
+  "url": "https://yesjob.brogu.ca/jobs/36df0524-ef00-40cc-8cbe-160b59f281d1",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 38,
+  "name": "YesJob \u2014 Imperial Kearl Power Engineering Technician Student",
+  "url": "https://yesjob.brogu.ca/jobs/419de5c0-6d70-4234-b25c-38f80664c820",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 39,
+  "name": "Jobs.ca \u2014 FLINT Plant Operator, Didsbury",
+  "url": "https://www.jobs.ca/flint-corp/jobs/plant-operator-didsbury-ab-c8d0009e4b6e",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 40,
+  "name": "Jobs.ca \u2014 AltaGas Operator 3, Sundre",
+  "url": "https://www.jobs.ca/altagas-ltd/jobs/altagas-operator-3-sundre-canada-8438e3677efb",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 41,
+  "name": "Jobs.ca \u2014 Saputo Millwright Apprentice, Alberta",
+  "url": "https://www.jobs.ca/saputo/jobs/industrial-mechanic-millwright-apprentice-alberta-d10f68fcaa6b",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 42,
+  "name": "Jobs.ca \u2014 Westerner Park Maintenance Technician \u2013 Power Engineer, Red Deer",
+  "url": "https://www.jobs.ca/westerner-park/jobs/maintenance-technician-power-engineer-red-deer-ab-cb8bf8bb72d6",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 43,
+  "name": "Jobillico \u2014 CNRL Power Engineering Student",
+  "url": "https://www.jobillico.com/en/job-offer/canadian-natural-resources-limitedoXthVs/power-engineering-student/17448921?lshs=0225e88e00bf18e699a6ee2ebd22fc851dcef12b865e4a02d0da5c991d96f45f&ipg=1&lijn=17448921&lijp=29996793&lirk=2&lids=0&lisp=0&liet=2",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 44,
+  "name": "GrabJobs \u2014 Pembina Gas Plant Operator, Whitecourt",
+  "url": "https://grabjobs.co/canada/job/full-time/admin-operations/gas-plant-operator-hiring-now-18457836",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 45,
+  "name": "GrabJobs \u2014 Champion Petfoods Power Engineer 4th Class",
+  "url": "https://grabjobs.co/canada/job/full-time/others/power-engineer-4th-class-153577486",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 46,
+  "name": "Power Engineering 101 Job Board",
+  "url": "https://powerengineering101.com/job/power-engineer-4th-class-83/",
+  "category": "board",
+  "kind": "niche"
+ },
+ {
+  "id": 47,
+  "name": "BOE Report Jobs \u2014 Plant Operator, Grande Cache",
+  "url": "https://jobs.boereport.com/job/plant-operator-grande-cache-grande-prairie-alberta/",
+  "category": "board",
+  "kind": "niche"
+ },
+ {
+  "id": 48,
+  "name": "Workopia \u2014 Field Operator, Rocky Mountain House / Ferrier",
+  "url": "https://workopia.io/jobs/c553f08d9748cfa2f2e9c103dba3ef06",
+  "category": "board",
+  "kind": "niche"
+ },
+ {
+  "id": 49,
+  "name": "Get Into Energy \u2014 Co-op Engineer, Edmonton",
+  "url": "https://getintoenergy.jobs/edmonton-ab/co-op-engineer-rotating-equipment/2A88326B17FD4549A24F6B056A065689/job/",
+  "category": "board",
+  "kind": "niche"
+ },
+ {
+  "id": 50,
+  "name": "Jobsora Canada \u2014 Boiler Operator, Calgary",
+  "url": "https://ca.jobsora.com/jobs-boiler-operator-calgary-ab",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 51,
+  "name": "JobTarget \u2014 Boiler Operator, Edmonton",
+  "url": "https://www.jobtarget.com/jobs/jt-m4htjs6szr/boiler-operator-edmonton-alberta",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 52,
+  "name": "Recruit.net Canada \u2014 Power Plant Operations",
+  "url": "https://canada.recruit.net/search-power-plant-operations-jobs",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 53,
+  "name": "Recruit.net \u2014 General Technician, Prentiss (Linde)",
+  "url": "https://www.recruit.net/job/general-technician-prentiss-ab-jobs/4E1E68F7C58DC111",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 54,
+  "name": "RMA Alberta Jobs \u2014 Operator II, Building Maintenance",
+  "url": "https://rmalberta.com/jobs/operator-ii-building-maintenance-4/",
+  "category": "government",
+  "kind": "board"
+ },
+ {
+  "id": 55,
+  "name": "RMA Alberta Jobs \u2014 Facility Maintenance Operator, Strathcona County",
+  "url": "https://rmalberta.com/jobs/facility-maintenance-operator/",
+  "category": "government",
+  "kind": "board"
+ },
+ {
+  "id": 56,
+  "name": "TemporaryJobs.ca \u2014 Calgary",
+  "url": "https://www.temporaryjobs.ca/jobs-in/calgary-ab",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 57,
+  "name": "JobLeads.com \u2014 Millwright, High Prairie",
+  "url": "https://www.jobleads.com/ca/job/millwright--high-prairie--e737b128a7d97525aa6e4af5b6a568f1f",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 58,
+  "name": "CareerJet Canada",
+  "url": "https://www.careerjet.ca",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 59,
+  "name": "Kijiji Jobs \u2014 Alberta",
+  "url": "https://www.kijiji.ca/b-jobs/alberta/camp-work/k0c45l9003",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 60,
+  "name": "KitJob \u2014 Steam Chief, Whitecourt (Alberta Newsprint)",
+  "url": "https://www.kitjob.ca/job/249947012/steam-chief-chief-power-engineer-whitecourt",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 61,
+  "name": "Jobsy \u2014 Conklin, Alberta",
+  "url": "https://jobsy.ca/jobs/alberta/conklin",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 62,
+  "name": "Oil & Gas Alert \u2014 Operator vacancy",
+  "url": "https://oilgasalert.com/vacancy/53982-operator",
+  "category": "board",
+  "kind": "niche"
+ },
+ {
+  "id": 63,
+  "name": "Rigzone \u2014 Wireline Operator, Alberta",
+  "url": "https://www.rigzone.com/oil/jobs/postings/1294668_Wireline_Operator?s=7&tid=5878100",
+  "category": "board",
+  "kind": "niche"
+ },
+ {
+  "id": 64,
+  "name": "JobsInCalgary \u2014 Building Operator I Floater, Rocky View Schools",
+  "url": "https://jobsincalgary.ca/jobs/temporary-building-operator-i-floater-all-areas-mwwcetq3-kho7",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 65,
+  "name": "ApplyNorth \u2014 Building Operator, Catholic Social Services, Edmonton",
+  "url": "https://www.applynorth.ca/jobs/2b64f5cb-b2b5-4e19-9aad-ba2991e57f15",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 66,
+  "name": "MuniServ \u2014 Facility Maintenance Operator II, Strathcona County",
+  "url": "https://muniserv.ca/jobs/facility-maintenance-operator-ii-txn1r",
+  "category": "government",
+  "kind": "board"
+ },
+ {
+  "id": 67,
+  "name": "TechJobs \u2014 General Maintenance Technician, Hyatt Regency Calgary",
+  "url": "https://www.techjobs.ca/hyatt-regency/jobs/general-maintenance-technician-full-time-calgary-ab-bcb059849476",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 68,
+  "name": "HireChats \u2014 ARC Plant Operator, Jayar",
+  "url": "https://hirechats.com/jobs/company-arc-resources-plant-operator-jayar-796662f2",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 69,
+  "name": "Sorce.jobs \u2014 Operations Coordinator, Gibson Energy",
+  "url": "https://www.sorce.jobs/jobs/operations-coordinator-gibson-energy-j1_P4dEMkgnoxxt2C4Q4zNmBuqAamXweaB-jQ36sv5EyYpmvymQcA",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 70,
+  "name": "CanadaJobs.com",
+  "url": "https://www.canadajobs.com/",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 71,
+  "name": "Canada University Jobs \u2014 Cooling Plant Operator",
+  "url": "https://canadauniversityjobs.com/jobs/cooling-plant-operator/",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 72,
+  "name": "HireDiverse",
+  "url": "https://hirediverse.ca/",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 73,
+  "name": "Saamis Employment \u2014 Boiler Operator",
+  "url": "https://saamisemployment.com/job/boiler/",
+  "category": "staffing",
+  "kind": "board"
+ },
+ {
+  "id": 74,
+  "name": "Stuart Olson \u2014 Journeyperson Boilermaker",
+  "url": "https://jobs.stuartolson.com/jobs/journeyperson-boilermaker/",
+  "category": "employer",
+  "kind": "portal"
+ },
+ {
+  "id": 75,
+  "name": "DeUnemployment \u2014 Strathcona Student Plant Operators Summer 2027",
+  "url": "https://deunemployment.com/job/workday/student-plant-operators-summer-2027~c3RyYXRoY29uYXJlc291cmNlcy53ZDEwLm15d29ya2RheWpvYnMuY29tHy9qb2IvTWVvdGEtU0svU3R1ZGVudC1QbGFudC1PcGVyYXRvcnMtLS1TdW1tZXItMjAyN19KUjEwMDgxMg",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 76,
+  "name": "SparcWork \u2014 TransAlta Steam Plant Operator I (Temporary)",
+  "url": "https://www.sparcwork.com/jobs/39191711/steam-plant-operator-i-temporary",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 77,
+  "name": "Canadian Forests / Forestry Jobs in Canada",
+  "url": "https://www.canadian-forests.com/job.html",
+  "category": "board",
+  "kind": "niche"
+ },
+ {
+  "id": 78,
+  "name": "JBS Food Canada \u2014 Careers",
+  "url": "https://jobs.jbsfoodsgroup.com",
+  "category": "employer",
+  "kind": "portal"
+ },
+ {
+  "id": 79,
+  "name": "Cushman & Wakefield \u2014 Building Operator, Calgary (Workday)",
+  "url": "https://cw.wd1.myworkdayjobs.com/External/job/Calgary-Canada/Building-Operator_R344960",
+  "category": "employer",
+  "kind": "portal"
+ },
+ {
+  "id": 80,
+  "name": "Calgary Stampede \u2014 Building Operator (via Adzuna)",
+  "url": "https://www.adzuna.ca/details/5531076008",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 81,
+  "name": "Startup.jobs \u2014 Operator, Via Separations",
+  "url": "https://startup.jobs/operator-viaseparations-5823288",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 82,
+  "name": "Unreasonable Job Board \u2014 Operator, Via Separations",
+  "url": "https://jobs.unreasonablegroup.com/companies/via-separations/jobs/40169989-operator",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 83,
+  "name": "City of Brooks \u2014 Careers (BambooHR)",
+  "url": "https://brooks.bamboohr.com/careers/318",
+  "category": "government",
+  "kind": "portal"
+ },
+ {
+  "id": 84,
+  "name": "Town of Oyen \u2014 Employment Opportunities",
+  "url": "https://www.townofoyen.com/p/townservice",
+  "category": "government",
+  "kind": "portal"
+ },
+ {
+  "id": 85,
+  "name": "Lifesaving Society \u2014 Find a Job",
+  "url": "https://www.lifesaving.org/member-services/find-a-job",
+  "category": "government",
+  "kind": "board"
+ },
+ {
+  "id": 86,
+  "name": "Cargill \u2014 Careers, High River",
+  "url": "https://careers.cargill.com/en/highriver-ab",
+  "category": "employer",
+  "kind": "portal"
+ },
+ {
+  "id": 87,
+  "name": "AgCareers.com \u2014 Bunge New Hire Trainee, 3rd Class Power Engineer",
+  "url": "https://www.agcareers.com/bunge/new-hire-trainee--3rd-class-power-engineer-job-1043499.cfm",
+  "category": "board",
+  "kind": "niche"
+ },
+ {
+  "id": 88,
+  "name": "CareersInFood.com \u2014 3rd Class Power Engineer, Cargill High River",
+  "url": "https://mbeta.careersinfood.com/3rd-class-power-engineer-job-1909651.htm",
+  "category": "board",
+  "kind": "niche"
+ },
+ {
+  "id": 89,
+  "name": "Labatt Breweries \u2014 Powerhouse Engineer, Edmonton (Jobs.ca)",
+  "url": "https://www.jobs.ca/labatt-breweries-of-canada/jobs/powerhouse-engineer-edmonton-ab-da51619403c6",
+  "category": "employer",
+  "kind": "portal"
+ },
+ {
+  "id": 90,
+  "name": "Alberta Distillers \u2014 Chief Power Engineer, Calgary (Glassdoor)",
+  "url": "https://www.glassdoor.ca/job-listing/chief-power-engineer-and-facilities-supervisor-alberta-distillers-limited-JV_IC2275123_KO0,46_KE47,73.htm?jl=1009703053056",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 91,
+  "name": "JobBanff.com \u2014 Rimrock Engineering Lead, Banff",
+  "url": "https://www.jobbanff.com/June-2026/June-2026-Banff-Jobs-Rimrock-Banff-Engineering-Lead-Canadian-Rockies.html",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 92,
+  "name": "Aecon \u2014 Millwright Journeyperson & Apprentice, Fort Saskatchewan",
+  "url": "https://jobs.aecon.com/job/Fort-Saskatchewan-Millwright%2C-Journeyperson-&-Apprentice-AB/604453217/",
+  "category": "employer",
+  "kind": "portal"
+ },
+ {
+  "id": 93,
+  "name": "Jardeg Construction \u2014 Apprentice Millwright, CNRL Albian (SnapJobSearch)",
+  "url": "https://ca.snapjobsearch.com/jobs/view/2487464",
+  "category": "staffing",
+  "kind": "board"
+ },
+ {
+  "id": 94,
+  "name": "JobsCareers.work \u2014 Millwright, Propak Systems, Airdrie",
+  "url": "https://jobscareers.work/opportunity/careers-millwright-apprenticejourneyman-airdrie-propak-635736975160248199-canada/",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 95,
+  "name": "Pure Staffing Solutions \u2014 Stationary Engineer Jobs",
+  "url": "https://www.purestaffing.com/stationary-engineer-jobs/",
+  "category": "staffing",
+  "kind": "board"
+ },
+ {
+  "id": 96,
+  "name": "Methanex \u2014 Power Engineering Summer Student, Medicine Hat (Adzuna)",
+  "url": "https://www.adzuna.ca/details/5547740579",
+  "category": "employer",
+  "kind": "portal"
+ },
+ {
+  "id": 97,
+  "name": "Dunkley Lumber \u2014 Kiln Operator / 4th Class Power Engineer, Grande Cache",
+  "url": "https://dunkleylumber.com/career/kiln-operator-4th-class-power-engineer/",
+  "category": "employer",
+  "kind": "portal"
+ },
+ {
+  "id": 98,
+  "name": "Banff Centre \u2014 5th Class Power Engineer (Glassdoor)",
+  "url": "https://www.glassdoor.ca/job-listing/5th-class-power-engineer-banff-centre-for-arts-and-creativity-JV_IC2274946_KO0,24_KE25,61.htm?jl=1009703151193",
+  "category": "employer",
+  "kind": "portal"
+ },
+ {
+  "id": 99,
+  "name": "Balchem \u2014 Barrhead (Adzuna)",
+  "url": "https://www.adzuna.ca/athabasca-region/certification-engineer",
+  "category": "employer",
+  "kind": "portal"
+ },
+ {
+  "id": 100,
+  "name": "Startec \u2014 Journeyperson Millwright, Calgary (Simplify)",
+  "url": "https://simplify.jobs/p/993fbdee-8ac5-4181-b2ae-249e8e5b17dd/Journeyperson-Millwright",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 101,
+  "name": "West Coast Reduction \u2014 Process Operator Class 4, Edmonton (MapleStack)",
+  "url": "https://maplestack.ca/jobs/wcrl-com/process-operator-class-4-2",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 102,
+  "name": "FirstService Residential \u2014 Junior Building Operator 5th Class, Calgary",
+  "url": "https://careers.fsresidential.com/jobs/18449221-junior-building-operator-5th-class",
+  "category": "employer",
+  "kind": "portal"
+ },
+ {
+  "id": 103,
+  "name": "Colliers \u2014 Building Operator, Edmonton (LiftMyCV)",
+  "url": "https://www.liftmycv.com/job/building-operator-colliers-macaulay-nicolls-inc-31f7cbfc/",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 104,
+  "name": "ENMAX \u2014 Building Operator, Calgary (LiftMyCV)",
+  "url": "https://www.liftmycv.com/job/building-operator-enmax-corporation-2174365e/",
+  "category": "employer",
+  "kind": "portal"
+ },
+ {
+  "id": 105,
+  "name": "Cavvy Energy \u2014 Power Engineering Summer Student, Jumping Pound (PDF)",
+  "url": "https://cavvyenergy.com/content/uploads/2026/02/Power-Engineering-Summer-Student-Jumping-Pound.pdf",
+  "category": "employer",
+  "kind": "portal"
+ },
+ {
+  "id": 106,
+  "name": "Cavvy Energy \u2014 Gas Plant Operator, Caroline (Pieridae PDF)",
+  "url": "https://www.pieridaeenergy.com/wp-content/uploads/2026/11/CVVY-Job-Posting-Gas-Plant-Operator-Caroline.pdf",
+  "category": "employer",
+  "kind": "portal"
+ },
+ {
+  "id": 107,
+  "name": "Mercer Peace River \u2014 Fibreline Operating Technician",
+  "url": "https://mercerint.com/careers/fibreline-operating-technician-4/",
+  "category": "employer",
+  "kind": "portal"
+ },
+ {
+  "id": 108,
+  "name": "Alberta-Pacific Forest Industries \u2014 Pressure Equipment Integrity Specialist, Boyle (Jobs.ca)",
+  "url": "https://www.jobs.ca/alberta-pacific-forest-industries-inc/jobs/pressure-equipment-integrity-specialist-boyle-ab-1b8f6f2135f8",
+  "category": "employer",
+  "kind": "portal"
+ },
+ {
+  "id": 109,
+  "name": "Government of Alberta \u2014 Job Postings",
+  "url": "https://jobpostings.alberta.ca/job/Edmonton-Power-Generation-and-Mechanical-Specialist/605641517/",
+  "category": "government",
+  "kind": "portal"
+ },
+ {
+  "id": 110,
+  "name": "MyRedDeerAlberta \u2014 Power Plant Engineer",
+  "url": "https://myreddeeralberta.ca/jobs/power-plant-engineer-98705",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 111,
+  "name": "MyLethbridgeAlberta \u2014 Power Engineer, Building Automation",
+  "url": "https://mylethbridgealberta.ca/jobs/power-engineer-building-automation-journeyperson-ii-3548243",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 112,
+  "name": "NAIT Careers \u2014 Student Research Assistant, Energy (Workday)",
+  "url": "https://nait.wd10.myworkdayjobs.com/en-US/NAIT_Careers/job/Main-Campus/Student-Research-Assistant--Energy--Casual-_JR100981",
+  "category": "college",
+  "kind": "portal"
+ },
+ {
+  "id": 113,
+  "name": "SAIT Careers \u2014 Laboratory Technologist (Lever)",
+  "url": "https://jobs.lever.co/sait/6a9215d1-aacc-4187-b2a4-fe1aea4f70a3?ref=opentoworkremote.com&utm_source=opentoworkremote.com",
+  "category": "college",
+  "kind": "portal"
+ },
+ {
+  "id": 114,
+  "name": "SAIT \u2014 4th Class Power Engineering Lab",
+  "url": "https://www.sait.ca/continuing-education/courses-and-certificates/courses/fourth-class-power-engineering-lab",
+  "category": "college",
+  "kind": "lab"
+ },
+ {
+  "id": 115,
+  "name": "Lakeland College \u2014 4th Class Steam Time",
+  "url": "https://www.lakelandcollege.ca/programs-and-courses/continuing-education/professional-energy-training/4th-class-steam-time.html",
+  "category": "college",
+  "kind": "lab"
+ },
+ {
+  "id": 116,
+  "name": "ABSA \u2014 QSCP Auditor / Safety Codes Officer (Jobs.ca)",
+  "url": "https://www.jobs.ca/absa-the-pressure-equipment-safety-authority/jobs/qscp-auditor-safety-codes-officer-edmonton-edmonton-ab-406bde6694c3",
+  "category": "government",
+  "kind": "portal"
+ },
+ {
+  "id": 117,
+  "name": "ALIS \u2014 Gas Plant Operator occupation profile",
+  "url": "https://alis.alberta.ca/occinfo/occupations-in-alberta/occupation-profiles/gas-plant-operator/",
+  "category": "government",
+  "kind": "reference"
+ },
+ {
+  "id": 118,
+  "name": "Covenant Health \u2014 Power Engineer 4th Class (SelectMinds)",
+  "url": "https://albertahs.referrals.selectminds.com/covenant/jobs/power-engineer-4th-class-557711",
+  "category": "employer",
+  "kind": "portal"
+ },
+ {
+  "id": 119,
+  "name": "Good Samaritan Society \u2014 Maintenance Worker 3, Stony Plain",
+  "url": "https://gss.org/careers/maintenance-worker-3-7/",
+  "category": "employer",
+  "kind": "portal"
+ },
+ {
+  "id": 120,
+  "name": "West Fraser \u2014 4th Class Power Engineer, Blue Ridge",
+  "url": "https://www.westfraser.com/jobs/4th-class-power-engineer",
+  "category": "employer",
+  "kind": "portal"
+ },
+ {
+  "id": 121,
+  "name": "Enerflex \u2014 Pipefitter, Calgary (Jobs.ca)",
+  "url": "https://www.jobs.ca/job/1e4be8b3-7f72-423b-a0a0-175c99d9e2f2",
+  "category": "employer",
+  "kind": "portal"
+ },
+ {
+  "id": 122,
+  "name": "Capital Power \u2014 Engineering Student (Workday)",
+  "url": "https://capitalpower.wd10.myworkdayjobs.com/External/job/Brampton-ON/Engineering-Student_JR807220",
+  "category": "employer",
+  "kind": "portal"
+ },
+ {
+  "id": 123,
+  "name": "Wolf Midstream \u2014 Senior Operator, WRF2 (Dayforce)",
+  "url": "https://jobs.dayforcehcm.com/wolfmidstream/candidateportal/jobs/1374",
+  "category": "employer",
+  "kind": "portal"
+ },
+ {
+  "id": 124,
+  "name": "Harvest Operations \u2014 Foreman, Chief Power Engineer, Conklin (Dayforce)",
+  "url": "https://jobs.dayforcehcm.com/en-US/harvestenergy/CANDIDATEPORTAL/jobs/371",
+  "category": "employer",
+  "kind": "portal"
+ },
+ {
+  "id": 125,
+  "name": "AHS \u2014 Maintenance Worker II, Rocky Mountain House Health Centre",
+  "url": "https://careers.albertahealthservices.ca/jobs/maintenance-worker-ii-521793",
+  "category": "employer",
+  "kind": "portal"
+ },
+ {
+  "id": 126,
+  "name": "Facebook \u2014 Stationary Engineers group",
+  "url": "https://www.facebook.com/groups/stationaryengineers/permalink/10162075930132554/",
+  "category": "community",
+  "kind": "board"
+ },
+ {
+  "id": 127,
+  "name": "Facebook \u2014 Power Engineering 101",
+  "url": "https://www.facebook.com/PowerEngineering101/posts/pfbid02Man4k7BdQD5Ak4Pg41o6iCVhXYeYkvLwUxDXHMgid4u37C9ViMqHvvuFHo32yQw2l",
+  "category": "community",
+  "kind": "board"
+ },
+ {
+  "id": 128,
+  "name": "Instagram \u2014 Power Engineering 101",
+  "url": "https://www.instagram.com/p/DfIlrc5CVZE/",
+  "category": "community",
+  "kind": "board"
+ },
+ {
+  "id": 129,
+  "name": "LinkedIn \u2014 Power Generation Engineer, Jereh (job view)",
+  "url": "https://ca.linkedin.com/jobs/view/power-generation-engineer-at-jereh-north-america-group-4494724347",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 130,
+  "name": "LinkedIn \u2014 GrizzlyTrek post",
+  "url": "https://www.linkedin.com/posts/grizzlytrek-group-ltd_grizzlytrek-edmontonjobs-commissioning-activity-7529230976758206464-LUiF",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 131,
+  "name": "Adzuna \u2014 Paramount Plant Operator, Alhambra / Leslieville",
+  "url": "https://www.adzuna.ca/details/5600426183",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 132,
+  "name": "Adzuna \u2014 Canlin Gas Plant Operator, Ferrier",
+  "url": "https://www.adzuna.ca/details/5597374639",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 133,
+  "name": "Adzuna \u2014 Tidewater Sulphur Handling Operator, Ram River",
+  "url": "https://www.adzuna.ca/details/5590821267",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 134,
+  "name": "Adzuna \u2014 Keyera Intermediate Plant Operator, Strachan",
+  "url": "https://www.adzuna.ca/details/5659624063",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 135,
+  "name": "Indeed \u2014 4th Class Power Engineer, Alberta",
+  "url": "https://ca.indeed.com/q-power-engineer-4th-class-l-alberta-jobs.html?rt=nc",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 136,
+  "name": "Jooble \u2014 Power Engineer, Edmonton",
+  "url": "https://ca.jooble.org/jobs-power-engineer/Edmonton%2C-AB",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 137,
+  "name": "Workopolis \u2014 pipeline, Alberta",
+  "url": "https://www.workopolis.com/search?l=alberta%2C+canada&q=pipeline",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 138,
+  "name": "Eluta \u2014 Enerflex jobs",
+  "url": "https://www.eluta.ca/jobs-at-enerflex",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 139,
+  "name": "MapleStack \u2014 Cenovus Plant Operator",
+  "url": "https://maplestack.ca/jobs/cenovus-com/plant-operator-1",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 140,
+  "name": "MapleStack \u2014 GrizzlyTrek Commissioning Operator",
+  "url": "https://maplestack.ca/jobs/grizzlytrekgroup-com/c-commissioning-operator-hpu",
+  "category": "board",
+  "kind": "aggregator"
+ },
+ {
+  "id": 141,
+  "name": "Jobs.ca \u2014 NES Fircroft Plant Operator, Grande Prairie",
+  "url": "https://www.jobs.ca/nes-fircroft/jobs/plant-operator-grande-prairie-ab-6270f04df096",
+  "category": "staffing",
+  "kind": "board"
+ },
+ {
+  "id": 142,
+  "name": "Birchcliff Energy \u2014 Plant Operator, Gordondale (PDF)",
+  "url": "https://birchcliffenergy.com/sites/default/files/2025-11/Plant%20Operator%20(16-31)%2011102025.pdf",
+  "category": "employer",
+  "kind": "portal"
+ }
+]

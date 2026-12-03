@@ -1,0 +1,1 @@
+{"description":"Steam Time Search Dashboard — one-click scan of 142 verified Alberta power-engineering job sources for 4th Class steam time (ABSA). Manual scan only.","engines":{"node":">=18"},"license":"UNLICENSED","main":"server.js","name":"steam-time-search-dashboard","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}

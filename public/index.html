@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steam Time Search Dashboard</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1>Steam Time Search Dashboard</h1>
+  <p class="sub">4th Class Power Engineering — steam time &amp; pressure-equipment routes in Alberta. Check whenever you like. Manual scan only — nothing runs in the background.</p>
+  <p class="sub small">ABSA 4th Class: 6 months assisting in a power plant over 250 kW, <strong>or</strong> 3 months in such a power plant + 12 months on pressure equipment (Route 2 — time from two employers can be combined), <strong>or</strong> 12 months in a heating plant over 750 kW while holding a 5th Class / Building Operator A or B (closed to Justin — he skipped 5th Class). Pressure-equipment time alone does <strong>not</strong> certify.</p>
+  <div id="scanbar">
+    <button id="scanBtn">Scan now</button>
+    <span id="scanStatus">Loading…</span>
+  </div>
+  <p id="scanMeta" class="small"></p>
+</header>
+
+<nav id="filters" aria-label="Filters">
+  <button data-filter="all" class="active">All</button>
+  <button data-filter="local">📍 Local only</button>
+  <button data-filter="student">Student Opportunities</button>
+  <button data-filter="steam">Steam time</button>
+  <button data-filter="pressure">Pressure time</button>
+  <button data-filter="asset">Certificate an asset only</button>
+  <button data-filter="paid">Paid lab</button>
+  <button data-filter="fifo">FIFO / camp</button>
+</nav>
+<input id="search" type="search" placeholder="Search title, employer or location…" aria-label="Search listings">
+
+<main>
+  <section>
+    <h2>Active listings <span id="activeCount"></span></h2>
+    <div id="jobs"></div>
+  </section>
+
+  <section>
+    <h2>Verify first — check before counting the time</h2>
+    <p class="small">These roles / plants look promising, but whether the time counts depends on the plant type, size, or ABSA's answer. Ask the plant's kW rating, whether it is an ABSA-registered power plant, and whether the chief will sign AB-66 / a reference.</p>
+    <div id="verifyFirst"></div>
+  </section>
+
+  <section>
+    <h2>Closed / Expired — never deleted <span id="closedCount"></span></h2>
+    <p class="small">Expired listings move here with the date. They are not erased, so a role is not chased twice.</p>
+    <details><summary>Show closed / expired listings</summary><div id="closed"></div></details>
+  </section>
+
+  <section>
+    <h2>Sources — what the scan looked at <span id="sourceCount"></span></h2>
+    <p class="small">Every source is attempted live on each Scan. <strong>LIVE</strong> = fetched in this scan. <strong>LINK-ONLY</strong> = blocked, sign-in-only, bot-protected or unreachable — open the link directly; nothing is faked for these.</p>
+    <details><summary>Show all sources with status</summary><div id="sources"></div></details>
+    <h3>Checked and rejected — not scanned</h3>
+    <p class="small">Sources that failed legitimacy / verification checks. They do not count in the 142.</p>
+    <div id="rejected"></div>
+  </section>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>

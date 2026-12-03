@@ -9,18 +9,115 @@ h2{margin-top:28px}
 #scanBtn{font-size:1.1em;padding:10px 22px;background:#0b5e3a;color:#fff;border:0;border-radius:8px;cursor:pointer}
 #scanBtn:disabled{opacity:.6;cursor:wait}
 #filters{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
-#filters button{padding:8px 12px;border:1px solid #0b5e3a;background:#fff;border-radius:999px;cursor:pointer}
-#filters button.active{background:#0b5e3a;color:#fff}
+/* ---- Route colour system ----
+ * One colour per route / tag, used identically on the filter buttons
+ * and on the pills on every card, so a colour means the same thing
+ * everywhere. Student Opportunities and FIFO / camp are deliberately
+ * the boldest (solid fills) so they jump out at a glance. */
+:root{
+  --c-steam:#1d4ed8; --c-steam-bg:#dbeafe; --c-steam-tx:#1e40af;
+  --c-pressure:#b45309; --c-pressure-bg:#ffedd5; --c-pressure-tx:#7c2d12;
+  --c-asset:#7e22ce; --c-asset-bg:#f3e8ff; --c-asset-tx:#581c87;
+  --c-student:#0f766e; --c-student-bright:#14b8a6; --c-student-dk:#115e59; --c-student-bg:#ccfbf1; --c-student-tx:#134e4a;
+  --c-paid:#475569; --c-paid-bg:#e2e8f0; --c-paid-tx:#1e293b;
+  --c-local:#15803d; --c-local-bg:#dcfce7; --c-local-tx:#14532d;
+  --c-fifo:#be185d; --c-fifo-dk:#9d174d; --c-fifo-bg:#fce7f3; --c-fifo-tx:#831843;
+  --c-new:#eab308; --c-new-dk:#a16207; --c-new-bg:#fde047; --c-new-tx:#422006;
+  --c-neutral:#4b5563; --c-neutral-bg:#e5e7eb; --c-neutral-tx:#1f2937;
+}
+#filters button{padding:8px 12px;border:1.5px solid var(--c-neutral);background:#fff;color:var(--c-neutral-tx);border-radius:999px;cursor:pointer;font-weight:600}
+#filters button[data-filter="steam"]{border-color:var(--c-steam);background:var(--c-steam-bg);color:var(--c-steam-tx)}
+#filters button[data-filter="pressure"]{border-color:var(--c-pressure);background:var(--c-pressure-bg);color:var(--c-pressure-tx)}
+#filters button[data-filter="asset"]{border-color:var(--c-asset);background:var(--c-asset-bg);color:var(--c-asset-tx)}
+#filters button[data-filter="student"]{border:2px solid var(--c-student-bright);background:var(--c-student);color:#fff;font-weight:700;box-shadow:0 0 0 2px #99f6e4}
+#filters button[data-filter="paid"]{border-color:var(--c-paid);background:var(--c-paid-bg);color:var(--c-paid-tx)}
+#filters button[data-filter="local"]{border-color:var(--c-local);background:var(--c-local-bg);color:var(--c-local-tx)}
+#filters button[data-filter="fifo"]{border:2px solid var(--c-fifo);background:var(--c-fifo-bg);color:var(--c-fifo-tx);font-weight:700}
+#filters button[data-filter="new"]{border:2px solid var(--c-new-dk);background:var(--c-new-bg);color:var(--c-new-tx);font-weight:700}
+#filters button.active{color:#fff}
+#filters button[data-filter="all"]{border-color:var(--c-neutral);background:var(--c-neutral-bg);color:var(--c-neutral-tx)}
+#filterNote{margin:0 0 10px}
+#filters button[data-filter="all"].active{background:var(--c-neutral);border-color:var(--c-neutral)}
+#filters button[data-filter="steam"].active{background:var(--c-steam);border-color:var(--c-steam)}
+#filters button[data-filter="pressure"].active{background:var(--c-pressure);border-color:var(--c-pressure)}
+#filters button[data-filter="asset"].active{background:var(--c-asset);border-color:var(--c-asset)}
+#filters button[data-filter="student"].active{background:var(--c-student-dk);border-color:var(--c-student-dk);box-shadow:0 0 0 3px #5eead4}
+#filters button[data-filter="paid"].active{background:var(--c-paid);border-color:var(--c-paid)}
+#filters button[data-filter="local"].active{background:var(--c-local);border-color:var(--c-local)}
+#filters button[data-filter="fifo"].active{background:var(--c-fifo);border-color:var(--c-fifo)}
+#filters button[data-filter="new"].active{background:var(--c-new);border-color:var(--c-new-dk);color:var(--c-new-tx)}
+.pill{display:inline-block;padding:2px 8px;border-radius:999px;background:var(--c-neutral-bg);border:1px solid var(--c-neutral);color:var(--c-neutral-tx);font-size:.85em}
+.pill.route-steam{background:var(--c-steam-bg);border-color:var(--c-steam);color:var(--c-steam-tx)}
+.pill.route-pressure{background:var(--c-pressure-bg);border-color:var(--c-pressure);color:var(--c-pressure-tx)}
+.pill.route-asset{background:var(--c-asset-bg);border-color:var(--c-asset);color:var(--c-asset-tx)}
+.pill.route-student,.pill.tag-student{background:var(--c-student);border-color:var(--c-student-bright);color:#fff;font-weight:700}
+.pill.route-paid{background:var(--c-paid-bg);border-color:var(--c-paid);color:var(--c-paid-tx)}
+.pill.tag-local{background:var(--c-local-bg);border-color:var(--c-local);color:var(--c-local-tx)}
+.pill.tag-fifo{background:var(--c-fifo);border-color:var(--c-fifo-dk);color:#fff;font-weight:700}
+.pill.tag-new{background:var(--c-new-bg);border-color:var(--c-new-dk);color:var(--c-new-tx);font-weight:700}
+.pill.tag-neutral{background:var(--c-neutral-bg);border-color:var(--c-neutral);color:var(--c-neutral-tx)}
+.pill.live{background:#d1fae5}
+.pill.linkonly{background:#fee2e2;border-color:#991b1b}
+.pill.seed{background:#fef3c7;border-color:#b45309}
+@media (prefers-color-scheme: dark){
+  body{background:#0f172a;color:#e2e8f0}
+  .card{background:#1e293b;border-color:#334155}
+  .card.verify{background:#3a2a12;border-color:#b45309}
+  .small{color:#a8b3c4}
+  a{color:#5eead4}
+  #search{background:#1e293b;color:#e2e8f0;border-color:#475569}
+  .breakdown{background:#0f172a;border-color:#334155}
+  .breakdown dt{color:#5eead4}
+  #filters button{background:#1e293b}
+  #filters button[data-filter="steam"]{background:#1e3a8a;color:#bfdbfe;border-color:#3b82f6}
+  #filters button[data-filter="pressure"]{background:#7c2d12;color:#fed7aa;border-color:#f59e0b}
+  #filters button[data-filter="asset"]{background:#581c87;color:#e9d5ff;border-color:#a855f7}
+  #filters button[data-filter="student"]{background:#0f766e;color:#fff;border-color:#2dd4bf}
+  #filters button[data-filter="paid"]{background:#334155;color:#e2e8f0;border-color:#64748b}
+  #filters button[data-filter="local"]{background:#14532d;color:#bbf7d0;border-color:#22c55e}
+  #filters button[data-filter="fifo"]{background:#831843;color:#fbcfe8;border-color:#f472b6}
+  #filters button[data-filter="new"]{background:#a16207;color:#fefce8;border-color:#facc15}
+  #filters button.active{color:#fff}
+  .pill.route-steam{background:#1e3a8a;border-color:#3b82f6;color:#bfdbfe}
+  .pill.route-pressure{background:#7c2d12;border-color:#f59e0b;color:#fed7aa}
+  .pill.route-asset{background:#581c87;border-color:#a855f7;color:#e9d5ff}
+  .pill.route-student,.pill.tag-student{background:#0f766e;border-color:#2dd4bf;color:#fff}
+  .pill.route-paid{background:#334155;border-color:#64748b;color:#e2e8f0}
+  .pill.tag-local{background:#14532d;border-color:#22c55e;color:#bbf7d0}
+  .pill.tag-fifo{background:#9d174d;border-color:#f472b6;color:#fff}
+  .pill.tag-new{background:#eab308;border-color:#facc15;color:#422006}
+  .pill.tag-neutral{background:#334155;border-color:#64748b;color:#e2e8f0}
+  .pill.live{background:#14532d;border-color:#22c55e;color:#bbf7d0}
+  .pill.seed{background:#713f12;border-color:#f59e0b;color:#fef3c7}
+  .pill.linkonly{background:#7f1d1d;border-color:#f87171;color:#fee2e2}
+  .srcbtn{background:#134e4a;border-color:#2dd4bf;color:#ccfbf1}
+}
 #search{width:100%;padding:10px;border:1px solid #999;border-radius:8px;font-size:1em}
 .card{border:1px solid #ccc;border-radius:10px;padding:14px;margin:12px 0;background:#fafafa}
 .card.verify{border-color:#b45309;background:#fff8e6}
 .card h3{margin:0 0 4px}
 .tags{display:flex;gap:6px;flex-wrap:wrap}
-.pill{display:inline-block;padding:2px 8px;border-radius:999px;background:#e6f2ec;border:1px solid #0b5e3a;font-size:.85em}
-.pill.live{background:#d1fae5}
-.pill.linkonly{background:#fee2e2;border-color:#991b1b}
-.pill.seed{background:#fef3c7;border-color:#b45309}
 a{color:#0b5e3a}
+#scanDetails{margin:2px 0 0}
+#scanDetails summary{font-size:.9em;font-weight:600}
+#scanDetails p{margin:6px 0 0}
 details{margin:8px 0}
 summary{cursor:pointer;font-weight:600}
-@media (max-width:600px){body{padding:12px}#scanBtn{width:100%}}
+.srcbtn{display:inline-block;margin-top:6px;padding:4px 10px;border:1px solid #0b5e3a;border-radius:999px;background:#e6f2ec;font-size:.85em;text-decoration:none}
+.breakdown{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;margin:10px 0;padding:10px 12px;background:#fff;border:1px solid #ddd;border-radius:8px;font-size:.95em}
+.breakdown div{display:contents}
+.breakdown dt{font-weight:700;color:#0b5e3a;white-space:nowrap}
+.breakdown dd{margin:0;overflow-wrap:anywhere}
+details.more{margin:8px 0}
+details.more p{margin:6px 0 0}
+@media (max-width:600px){
+  body{padding:12px}
+  #scanBtn{width:100%}
+  #filters button{padding:10px 14px}
+  /* The header blurbs (intro + ABSA routes) are never hidden on mobile. */
+  .sub{display:block}
+  header,main,.card,.breakdown{max-width:100%}
+  h1{font-size:1.4em;overflow-wrap:anywhere}
+  .breakdown{grid-template-columns:auto 1fr;font-size:.92em}
+  .breakdown dt{white-space:normal}
+}

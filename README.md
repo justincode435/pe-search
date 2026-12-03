@@ -1,9 +1,10 @@
 # Steam Time Search Dashboard — Render / GitHub version
 
 One-click scan of **142 verified sources** for 4th Class Power Engineering
-steam time and pressure-equipment routes in Alberta. Built for Justin,
-a 4th Class Power Engineering student in Rocky Mountain House, Alberta,
-between Part A and Part B (skipped 5th Class).
+steam time and pressure-equipment routes in Alberta. For anyone working
+toward a 4th Class Power Engineering certificate in Alberta — students
+who still need steam time, and job-seekers looking for roles where a
+4th Class certificate is an asset rather than a requirement.
 
 **Manual scan only.** Nothing runs in the background and there is no
 schedule. Press **Scan now** and the server attempts all 142 sources,
@@ -30,8 +31,15 @@ with its date/time.
   only if the certificate is an asset / preferred / "willing to obtain".
   Anything requiring a valid certificate or completed steam/firing
   time is filtered out of active results and counted, not shown.
-- **Closed / Expired:** expired listings move there with the date and
-  are never deleted.
+- **Every card shows the same short essentials breakdown** on mobile
+  and desktop — **Posted / Closes / Location / Gives you / Certificate /
+  Shift**, plus **Pay** when the posting states it. Posted and Closes
+  are extracted from the full posting text where available; when a
+  posting shows no date, the line says so explicitly
+  ("date not shown — check the posting") instead of staying blank.
+  No date is ever guessed. The header ABSA explainer links to its
+  source: **Source: ABSA Fourth Class** —
+  https://www.absa.ca/examination-and-certification/power-engineers/1st-class-5th-class-pe/fourth-class/
 - **Verify first:** roles where whether the time counts depends on
   plant type/size (e.g. Rocky Mountain House Health Centre, Sundre
   fractionation plant, Special Oilwell Boiler work) — ask for plant
@@ -40,10 +48,38 @@ with its date/time.
   + reason per source (bot-blocked, sign-in-only, JavaScript-only,
   unreachable). Nothing is faked for blocked boards such as Indeed,
   LinkedIn, Adzuna, Jooble and Workopolis.
-- **Checked and rejected:** 21 sources that failed legitimacy /
-  verification (including CanadaJobBank.org, which impersonates the
-  official Job Bank at jobbank.gc.ca, and mail.jobbankcanada.com).
-  They do not count in the 142.
+- **Multi-select filters:** pick more than one filter at a time —
+  every selected button stays visibly active, and a card is shown
+  only if it matches **ALL** selected filters (e.g. Local + Student
+  Opportunities, or Steam time + FIFO / camp). Tap a selected
+  filter again to turn it off, or **✕ Clear all** to reset to
+  everything. The rule is stated in a note under the filters.
+- **Colour-coded filters and pills:** each route has its own colour,
+  used identically on the filter buttons and on the pills on every
+  card — Steam time blue, Pressure time amber, Certificate an asset
+  only purple, Student Opportunities vivid teal, Paid lab slate,
+  Local green, FIFO / camp rose. Student Opportunities and FIFO /
+  camp use bold solid fills so they jump out at a glance. The active
+  filter is a solid fill. Colours hold up in dark mode too
+  (`prefers-color-scheme`), and all text/background pairs meet
+  4.5:1 contrast.
+- **NEW tag:** any posting that first appears in the latest scan
+  (compared against the saved previous scan) gets a bright yellow
+  **NEW** tag on its card, and a **✦ New only** filter button in the
+  same yellow. The tag lives only on the scan where the posting
+  first appears — on the next scan it clears by itself. The scan
+  headline shows the count, e.g. "3 new since last scan". The first
+  scan in a fresh deployment establishes the baseline, so nothing
+  is tagged NEW on it.
+- **Sorted by posted date, newest first:** active listings and the
+  Closed / Expired list are both sorted by posted date, newest
+  first, on desktop and mobile. Every card shows its posted date
+  in its short breakdown (`Posted: <date>`, or "Posted: date not
+  shown" when the posting gives none — a date is never invented).
+  Cards with no posted date go at the bottom of the list.
+- **Checked and rejected** (21 sources) is likewise behind a
+  collapsed triangle dropdown by default; the list and its reasons
+  are intact, just hidden until expanded.
 - No ads, no AdSense code, no ad slots.
 
 ## Files

@@ -10,24 +10,27 @@
 <header>
   <h1>Steam Time Search Dashboard</h1>
   <p class="sub">4th Class Power Engineering — steam time &amp; pressure-equipment routes in Alberta. Check whenever you like. Manual scan only — nothing runs in the background.</p>
-  <p class="sub small">ABSA 4th Class: 6 months assisting in a power plant over 250 kW, <strong>or</strong> 3 months in such a power plant + 12 months on pressure equipment (Route 2 — time from two employers can be combined), <strong>or</strong> 12 months in a heating plant over 750 kW while holding a 5th Class / Building Operator A or B (closed to Justin — he skipped 5th Class). Pressure-equipment time alone does <strong>not</strong> certify.</p>
+  <p class="sub small">ABSA 4th Class: 6 months assisting in a power plant over 250 kW, <strong>or</strong> 3 months in such a power plant + 12 months on pressure equipment (Route 2 — time from two employers can be combined), <strong>or</strong> 12 months in a heating plant over 750 kW while holding a 5th Class / Building Operator A or B (this route requires holding a 5th Class / Building Operator A or B certificate). Pressure-equipment time alone does <strong>not</strong> certify. <a class="srcbtn" href="https://www.absa.ca/examination-and-certification/power-engineers/1st-class-5th-class-pe/fourth-class/" target="_blank" rel="noopener">Source: ABSA Fourth Class ↗</a></p>
   <div id="scanbar">
     <button id="scanBtn">Scan now</button>
     <span id="scanStatus">Loading…</span>
   </div>
   <p id="scanMeta" class="small"></p>
+  <details id="scanDetails" class="small"><summary>Scan details</summary><p id="scanMetaDetail"></p></details>
 </header>
 
 <nav id="filters" aria-label="Filters">
-  <button data-filter="all" class="active">All</button>
-  <button data-filter="local">📍 Local only</button>
-  <button data-filter="student">Student Opportunities</button>
-  <button data-filter="steam">Steam time</button>
-  <button data-filter="pressure">Pressure time</button>
-  <button data-filter="asset">Certificate an asset only</button>
-  <button data-filter="paid">Paid lab</button>
-  <button data-filter="fifo">FIFO / camp</button>
+  <button data-filter="all" class="active" aria-pressed="true" title="Clear all filters — show everything">✕ Clear all</button>
+  <button data-filter="new" aria-pressed="false">✦ New only</button>
+  <button data-filter="local" aria-pressed="false">📍 Local only</button>
+  <button data-filter="student" aria-pressed="false">Student Opportunities</button>
+  <button data-filter="steam" aria-pressed="false">Steam time</button>
+  <button data-filter="pressure" aria-pressed="false">Pressure time</button>
+  <button data-filter="asset" aria-pressed="false">Certificate an asset only</button>
+  <button data-filter="paid" aria-pressed="false">Paid lab</button>
+  <button data-filter="fifo" aria-pressed="false">FIFO / camp</button>
 </nav>
+<p class="small" id="filterNote">Pick more than one filter — a listing is shown only if it matches <strong>ALL</strong> selected filters. Tap a selected filter again to turn it off, or “Clear all” to show everything.</p>
 <input id="search" type="search" placeholder="Search title, employer or location…" aria-label="Search listings">
 
 <main>
@@ -54,7 +57,7 @@
     <details><summary>Show all sources with status</summary><div id="sources"></div></details>
     <h3>Checked and rejected — not scanned</h3>
     <p class="small">Sources that failed legitimacy / verification checks. They do not count in the 142.</p>
-    <div id="rejected"></div>
+    <details><summary>Show checked and rejected sources</summary><div id="rejected"></div></details>
   </section>
 </main>
 <script src="/app.js"></script>
